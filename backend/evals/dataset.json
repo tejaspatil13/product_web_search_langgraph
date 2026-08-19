@@ -1,0 +1,17 @@
+[
+    {
+        "question": "Who is the Prime Minister of India?",
+        "expected_route": "search",
+        "reference_answer": "Narendra Modi is the Prime Minister of India."
+    },
+    {
+        "question": "What is the capital of France?",
+        "expected_route": "search",
+        "reference_answer": "Paris is the capital of France."
+    },
+    {
+        "question": "What is machine learning?",
+        "expected_route": "general",
+        "reference_answer": "Machine learning is a field of AI..."
+    }
+]

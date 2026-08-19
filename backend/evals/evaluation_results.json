@@ -1,0 +1,47 @@
+[
+    {
+        "query": "Who is the Prime Minister of India?",
+        "result_count": 3,
+        "context_characters": 3208,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "total_tokens": 0,
+        "answer": "The current Prime Minister of India is Narendra Modi. He has been serving in this position since May 26, 2014."
+    },
+    {
+        "query": "What is the capital of France?",
+        "result_count": 3,
+        "context_characters": 3090,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "total_tokens": 0,
+        "answer": "The capital of France is Paris. It has been the capital since its liberation in 1944, except for a brief period during World War II when the government was relocated to other cities such as Tours, Bordeaux, and Algiers. Paris is located in the north-central part of the country and is the center of commerce and culture in France."
+    },
+    {
+        "query": "What is artificial intelligence?",
+        "result_count": 3,
+        "context_characters": 3420,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "total_tokens": 0,
+        "answer": "Artificial intelligence (AI) is a field of computer science that enables machines and computer systems to simulate human cognitive functions, such as learning, reasoning, problem-solving, perception, and language understanding. It uses artificial neural network models and sophisticated algorithms to analyze large amounts of data, allowing AI to understand complex questions, predict intentions, identify objects in images, and synthesize valuable information.\n\nAI is used in various applications, including health research and development, where it has produced promising results in early detection of cancers and serious diseases. It is also used in designing virtual prototypes of products, reducing development costs and enabling faster exploration of possible solutions.\n\nThere are different types of AI, including Artificial General Intelligence (AGI) and Artificial Superintelligence (ASI). AGI is a proposed future step in AI technology that would be capable of performing a broad range of tasks and utilizing human-like reasoning to learn, adapt, and improve. ASI is the most advanced theoretical form of AI, which would be a self-aware entity operating beyond human control, significantly surpassing human intelligence in reasoning, creativity, and emotional intelligence.\n\nOverall, AI is a transformational technology that can bring meaningful and positive change to people and societies, and it has the potential to automate and optimize routine processes, freeing humans from repetitive and tedious chores."
+    },
+    {
+        "query": "What is the latest news about SpaceX?",
+        "result_count": 3,
+        "context_characters": 3787,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "total_tokens": 0,
+        "answer": "The latest news about SpaceX includes the company's expansion of its Starship operations in Florida, with the construction of a new integration facility called Gigabay next to its HangarX location at NASA's Kennedy Space Center. Additionally, SpaceX is working on a simplified mission architecture and concept of operations for the Artemis III mission, which aims to return humans to the Moon. The company has also recently gone public with the largest initial public offering in history, with its stock closing up 19% on the first day of trading. Furthermore, SpaceX has signed a contract with the Vietnamese aerospace company VinSpace to launch its first satellites in 2027. However, the company has also faced some challenges, including a recent incident where a rocket piece is set to slam into the moon, and a Starship test flight being called off due to a startup issue with the engines. Overall, SpaceX continues to push the boundaries of space technology and exploration, with its founder Elon Musk becoming the world's first trillionaire after the company's IPO."
+    },
+    {
+        "query": "Who is the CEO of Microsoft?",
+        "result_count": 3,
+        "context_characters": 4096,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "total_tokens": 0,
+        "answer": "The CEO of Microsoft is Satya Nadella. He has been the CEO since 2014 and has played a pivotal role in transforming the company, particularly in the areas of cloud computing and enterprise services. Nadella is also the chairman of Microsoft, a position he has held since 2021."
+    }
+]
